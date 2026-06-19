@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mission Accomplished | Staj Vedası</title>
+    <!-- Siber vibe için Google Fonts'tan Roboto Mono fontu -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Arka plan siber efektleri için ana kapsayıcı -->
+    <div class="cyber-container">
+        
+        <!-- HEADER / GİRİŞ -->
+        <header class="hero-section">
+            <div class="cyber-badge">AUTOBOT PROTOCOL: ACTIVATED</div>
+            <h1>MISSION ACCOMPLISHED</h1>
+            <p class="subtitle">Stajyer Dönemi Sona Erdi. Cybertron'a Dönüş Başlıyor.</p>
+            <div class="glow-line"></div>
+        </header>
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+            
+            <!-- SİTEM DURUM RAPORU (DASHBOARD) -->
+            <section class="cyber-card dashboard-section">
+                <h2>[SİSTEM DURUM RAPORU]</h2>
+                <div class="stat-group">
+                    <div class="stat-label">KOD YAZMA ENERJİSİ [⚡]</div>
+                    <div class="progress-bar"><div class="progress-fill" style="width: 95%;"></div></div>
+                    <div class="stat-value">%95</div>
+                </div>
+                <div class="stat-group">
+                    <div class="stat-label">EKİBİN KAHVE TÜKETİMİ [☕]</div>
+                    <div class="progress-bar"><div class="progress-fill alert-fill" style="width: 100%;"></div></div>
+                    <div class="stat-value">%120 (OVERLOAD)</div>
+                </div>
+                <div class="stat-group">
+                    <div class="stat-label">BUG TEMİZLEME GÜCÜ [🛠️]</div>
+                    <div class="progress-bar"><div class="progress-fill" style="width: 85%;"></div></div>
+                    <div class="stat-value">%85</div>
+                </div>
+                <div class="stat-group">
+                    <div class="stat-label">MİZAH VE UYUM SEVİYESİ [😎]</div>
+                    <div class="progress-bar"><div class="progress-fill" style="width: 100%;"></div></div>
+                    <div class="stat-value">%100</div>
+                </div>
+            </section>
+
+            <!-- LOGLAR -->
+            <section class="cyber-card">
+                <h2>[LOG_01]: NELER ÖĞRENDİM?</h2>
+                <ul>
+                    <li>⚡ Gerçek dünya projelerinde kod geliştirmeyi,</li>
+                    <li>🛠️ Harika bir ekiple kriz anlarını yönetmeyi,</li>
+                    <li>☕ Ve bolca kahve tüketerek bug temizlemeyi...</li>
+                </ul>
+            </section>
+
+            <section class="cyber-card">
+                <h2>[LOG_02]: EKİBE MESAJ</h2>
+                <p>Bana bu süreçte destek olan, her soruma sabırla cevap veren tüm ekip arkadaşlarıma sonsuz teşekkürler. Sizlerle çalışmak bir şerefti!</p>
+            </section>
+
+            <!-- CYBERTRON GÖRSEL ARŞİVİ (5 FOTOĞRAFLI GALERİ) -->
+            <section class="cyber-card gallery-section">
+                <h2>[CYBERTRON GÖRSEL ARŞİVİ]</h2>
+                <p class="archive-desc">Staj görevine ait kurtarılmış görsel veriler yükleniyor...</p>
+                
+                <div class="cyber-gallery">
+                    <div class="gallery-item">
+                        <div class="scan-line"></div>
+                        <img src="foto1.jpg" alt="Ekip Görevi">
+                        <div class="img-label">GÖRSEL_01: ANA EKİP</div>
+                    </div>
+
+                    <div class="gallery-item">
+                        <div class="scan-line"></div>
+                        <img src="foto2.jpg" alt="Çalışma İstasyonu">
+                        <div class="img-label">GÖRSEL_02: STASYON</div>
+                    </div>
+
+                    <div class="gallery-item">
+                        <div class="scan-line"></div>
+                        <img src="foto3.jpg" alt="Enerji Kaynağı">
+                        <div class="img-label">GÖRSEL_03: KAHVE_MOLASI</div>
+                    </div>
+
+                    <div class="gallery-item">
+                        <div class="scan-line"></div>
+                        <img src="foto4.jpg" alt="Operasyon Alanı">
+                        <div class="img-label">GÖRSEL_04: OFİS_GÜNLÜKLERİ</div>
+                    </div>
+
+                    <div class="gallery-item">
+                        <div class="scan-line"></div>
+                        <img src="foto5.jpg" alt="Kapanış Hatırası">
+                        <div class="img-label">GÖRSEL_05: SON_SİNYAL [VEDA]</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- OPTIMUS PRIME SES PANELİ -->
+            <section class="cyber-card optimus-panel">
+                <h2>[PROTOKOL: SON SÖZ]</h2>
+                <p>Son bir mesaj bırakmak için aşağıdaki butonu aktive edin.</p>
+                
+                <button id="activate-speech-btn" class="cyber-btn prime-btn">
+                    ⚡ SÖZ SENİNDİR OPTIMUS PRIME ⚡
+                </button>
+
+                <div id="prime-speech-div" class="speech-box hidden">
+                    <div class="audio-status">🔊 SİNYAL ALINDI: ARKA PLAN MÜZİĞİ ÇALIYOR...</div>
+                    
+                    <blockquote class="prime-text">
+                        "Our races united by a history long forgotten, and a future we shall share. I am Optimus Prime, and I send this message to any surviving Autobots taking refuge among the stars: We are here. We are home."
+                        <br><br>
+                        <span class="tr-text">(TÜRKÇESİ: "Irklarımız, çoktan unutulmuş bir tarih ve paylaşacağımız bir gelecekle birleşti. Ben Optimus Prime, yıldızların arasında sığınan ve hayatta kalan tüm Autobotlara bu mesajı gönderiyorum: Biz buradayız. Biz evdeyiz.")</span>
+                    </blockquote>
+                </div>
+            </section>
+
+            <!-- Gizli Ses Dosyası -->
+            <audio id="bg-music" src="optimus-theme.mp3" loop></audio>
+        </main>
+
+        <!-- İLETİŞİM / SİNYAL -->
+        <footer class="cyber-footer">
+            <p>Sinyal Göndermeye Devam Edin:</p>
+            <div class="links">
+                <a href="#" target="_blank" class="cyber-btn">LINKEDIN</a>
+                <a href="#" target="_blank" class="cyber-btn">GITHUB</a>
+            </div>
+        </footer>
+
+    </div>
+
+    <!-- JAVASCRIPT KODLARI -->
+    <script>
+        const playBtn = document.getElementById('activate-speech-btn');
+        const speechDiv = document.getElementById('prime-speech-div');
+        const bgMusic = document.getElementById('bg-music');
+
+        playBtn.addEventListener('click', function() {
+            bgMusic.play().catch(error => {
+                console.log("Müzik hatası:", error);
+                alert("Müzik dosyası bulunamadı! 'optimus-theme.mp3' dosyasının index.html ile aynı klasörde olduğundan emin ol.");
+            });
+
+            speechDiv.classList.remove('hidden');
+            speechDiv.classList.add('fade-in');
+
+            playBtn.innerHTML = "🤖 PROTOKOL BAŞLATILDI 🤖";
+            playBtn.disabled = true;
+            playBtn.style.opacity = "0.6";
+        });
+    </script>
+</body>
+</html>

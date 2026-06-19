@@ -1,0 +1,323 @@
+/* GENEL AYARLAR */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto Mono', monospace;
+}
+
+body {
+    background-color: #0a0f1d;
+    color: #e2e8f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+    overflow-x: hidden;
+}
+
+/* ANA CONTAINER */
+.cyber-container {
+    width: 100%;
+    max-width: 800px;
+    background: linear-gradient(145deg, #0f172a, #050b14);
+    border: 2px solid #00f0ff;
+    box-shadow: 0 0 30px rgba(0, 240, 255, 0.2), inset 0 0 15px rgba(0, 240, 255, 0.1);
+    border-radius: 12px;
+    padding: 40px;
+    position: relative;
+}
+
+/* HEADER / HERO */
+.hero-section {
+    text-align: center;
+    margin-bottom: 40px;
+    position: relative;
+}
+
+.cyber-badge {
+    display: inline-block;
+    background-color: rgba(0, 240, 255, 0.1);
+    color: #00f0ff;
+    border: 1px solid #00f0ff;
+    padding: 5px 15px;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+    border-radius: 4px;
+}
+
+h1 {
+    font-size: 2.5rem;
+    color: #ffffff;
+    text-shadow: 0 0 10px rgba(0, 240, 255, 0.5);
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #8892b0;
+    font-size: 1rem;
+}
+
+.glow-line {
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #00f0ff, #ff003c, transparent);
+    margin-top: 25px;
+}
+
+/* SİBER KARTLAR */
+.cyber-card {
+    background: rgba(15, 23, 42, 0.6);
+    border-left: 4px solid #ff003c;
+    border-right: 1px solid rgba(255, 255, 255, 0.1);
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 0 8px 8px 0;
+}
+
+.cyber-card h2 {
+    color: #ff003c;
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+}
+
+.cyber-card ul {
+    list-style: none;
+}
+
+.cyber-card ul li {
+    margin-bottom: 10px;
+    position: relative;
+    padding-left: 20px;
+}
+
+.cyber-card ul li::before {
+    content: ">";
+    position: absolute;
+    left: 0;
+    color: #00f0ff;
+    font-weight: bold;
+}
+
+/* SİSTEM DURUM RAPORU TASARIMI */
+.stat-group {
+    margin-bottom: 20px;
+}
+
+.stat-label {
+    font-size: 11px;
+    color: #8892b0;
+    margin-bottom: 5px;
+    letter-spacing: 1px;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 8px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(0, 240, 255, 0.2);
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #0055ff, #00f0ff);
+    box-shadow: 0 0 10px rgba(0, 240, 255, 0.5);
+}
+
+.alert-fill {
+    background: linear-gradient(90deg, #bb002c, #ff003c) !important;
+    box-shadow: 0 0 10px rgba(255, 0, 60, 0.5) !important;
+}
+
+.stat-value {
+    font-size: 12px;
+    color: #ffffff;
+    margin-top: 5px;
+    text-align: right;
+    font-weight: bold;
+}
+
+/* CYBERTRON GALERİ TASARIMI */
+.archive-desc {
+    font-size: 12px;
+    color: #64748b;
+    margin-bottom: 20px;
+}
+
+.cyber-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+}
+
+.gallery-item {
+    position: relative;
+    background: #050b14;
+    border: 1px solid rgba(0, 240, 255, 0.3);
+    padding: 8px;
+    border-radius: 6px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 4px;
+    filter: grayscale(30%) sepia(10%) hue-rotate(180deg);
+    transition: all 0.3s ease;
+}
+
+.gallery-item:hover {
+    border-color: #ff003c;
+    box-shadow: 0 0 15px rgba(255, 0, 60, 0.3);
+    transform: scale(1.02);
+}
+
+.gallery-item:hover img {
+    filter: grayscale(0%) sepia(0%) hue-rotate(0deg);
+}
+
+.img-label {
+    font-size: 10px;
+    color: #00f0ff;
+    margin-top: 8px;
+    text-align: center;
+    letter-spacing: 1px;
+}
+
+.scan-line {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background: rgba(0, 240, 255, 0.5);
+    box-shadow: 0 0 8px #00f0ff;
+    animation: scan 3s linear infinite;
+    pointer-events: none;
+    z-index: 2;
+}
+
+/* BUTONLAR */
+.cyber-btn {
+    display: inline-block;
+    background: transparent;
+    color: #00f0ff;
+    border: 1px solid #00f0ff;
+    padding: 12px 25px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border-radius: 4px;
+    text-shadow: 0 0 5px rgba(0, 240, 255, 0.5);
+}
+
+.cyber-btn:hover {
+    background: #00f0ff;
+    color: #0a0f1d;
+    box-shadow: 0 0 15px #00f0ff;
+}
+
+.prime-btn {
+    width: 100%;
+    border-color: #ff003c;
+    color: #ff003c;
+    text-shadow: 0 0 5px rgba(255, 0, 60, 0.5);
+    background: rgba(255, 0, 60, 0.05);
+}
+
+.prime-btn:hover {
+    background: #ff003c;
+    color: #ffffff;
+    box-shadow: 0 0 20px #ff003c;
+}
+
+/* KONUŞMA BÖLÜMÜ */
+.hidden {
+    display: none !important;
+}
+
+.speech-box {
+    margin-top: 25px;
+    padding: 25px;
+    background: rgba(5, 11, 20, 0.9);
+    border: 2px dashed #00f0ff;
+    box-shadow: 0 0 20px rgba(0, 240, 255, 0.2);
+    border-radius: 8px;
+}
+
+.audio-status {
+    color: #00f0ff;
+    font-size: 11px;
+    margin-bottom: 15px;
+    letter-spacing: 2px;
+    font-weight: bold;
+    animation: blink 1.5s infinite;
+}
+
+.prime-text {
+    font-style: italic;
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: #ffffff;
+}
+
+.tr-text {
+    font-size: 0.9rem;
+    color: #64748b;
+    display: block;
+    margin-top: 15px;
+}
+
+/* FOOTER */
+.cyber-footer {
+    text-align: center;
+    margin-top: 40px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding-top: 20px;
+}
+
+.cyber-footer p {
+    color: #64748b;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.links {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+/* ANİMASYONLAR */
+.fade-in {
+    animation: fadeInAnimation 0.8s forwards;
+}
+
+@keyframes fadeInAnimation {
+    0% { opacity: 0; transform: translateY(15px); }
+    100% { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes blink {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.4; }
+}
+
+@keyframes scan {
+    0% { top: 0%; }
+    50% { top: 100%; }
+    100% { top: 0%; }
+}
